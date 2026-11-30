@@ -15,6 +15,10 @@ export const editais = [
       {
         label: "Lista de Interessados Habilitados",
         url: "/editais/Lista_Interessados_habilitados.pdf",
+      },
+      {
+        label: "Pedidos de Providência - Documentos de Inscrição",
+        url: "/editais/Pedidos_Providencia_Documentos_Inscricao.pdf",
       }
     ]
   },
