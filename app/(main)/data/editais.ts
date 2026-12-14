@@ -19,6 +19,10 @@ export const editais = [
       {
         label: "Pedidos de Providência - Documentos de Inscrição",
         url: "/editais/Pedidos_Providencia_Documentos_Inscricao.pdf",
+      },
+      {
+        label: "Pedidos de Providência - Documentos de Titularidade",
+        url: "/editais/Pedidos-de-providencia_Documentos-titularidade.pdf",
       }
     ]
   },
